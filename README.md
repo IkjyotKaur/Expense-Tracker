@@ -9,7 +9,7 @@
 GitHub Repository
 
 ```bash
-git clone https://github.com/IkjyotKaur/ExpenseTracker.git
+git clone https://github.com/IkjyotKaur/Expense-Tracker.git
 cd ExpenseTracker
 ```
 
